@@ -1,0 +1,1891 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shivani &amp; Vivek — Wedding Invitation</title>
+  <meta name="description"
+    content="Smt. Rekhatai &amp; Shri. Dr. Bhimrao S. Pawar invite you to the wedding of their daughter Shivani with Vivek on 4 January 2027 at Hotel Tuli Grand Imperial, Nagpur.">
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+  <link href="./css/fonts.css" rel="stylesheet">
+  <style>
+    :root {
+      --ivory: #FBF4E6;
+      --cream: #F4E7CF;
+      --ink: #4A2A1C;
+      --ink-soft: #7A5A44;
+      --sindoor: #A8232E;
+      --rose: #C95A72;
+      --gold: #B8862B;
+      --gold-soft: #DDBB72;
+      --teal: #1F6F6B;
+      --serif: "Cormorant Garamond", Georgia, serif;
+      --caps: "Cinzel", Georgia, serif;
+      --script: "Pinyon Script", cursive;
+      --deva: "Tiro Devanagari Hindi", serif
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: clip
+    }
+
+    body {
+      font-family: var(--serif);
+      color: var(--ink);
+      font-size: 19px;
+      line-height: 1.6;
+      background: linear-gradient(#fbf4e6db, #fbf4e6db), var(--ivory);
+      overflow-x: clip !important
+    }
+
+    img {
+      display: block;
+      max-width: 100%
+    }
+
+    [hidden] {
+      display: none !important
+    }
+
+    .petals {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 50
+    }
+
+    .head {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 56px;
+      padding: 0 20px
+    }
+
+    .motif {
+      width: 150px;
+      margin: 0 auto 10px
+    }
+
+    .kicker {
+      font-family: var(--caps);
+      font-size: 13px;
+      letter-spacing: .28em;
+      text-transform: uppercase;
+      color: var(--gold)
+    }
+
+    h2 {
+      font-family: var(--serif);
+      font-weight: 500;
+      font-size: clamp(34px, 5.4vw, 54px);
+      line-height: 1.12;
+      color: var(--sindoor);
+      margin: 8px 0 14px
+    }
+
+    .lede {
+      color: var(--ink-soft);
+      font-size: 20px
+    }
+
+    .rv {
+      opacity: 0;
+      transform: translateY(34px);
+      transition: opacity 1s ease, transform 1s cubic-bezier(.2, .7, .2, 1)
+    }
+
+    .rv.in {
+      opacity: 1;
+      transform: none
+    }
+
+    .hero {
+      height: 260vh;
+      position: relative
+    }
+
+    .stage {
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      overflow: hidden;
+      --p: 0
+    }
+
+    .sky {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: scale(calc(1.05 + var(--p) * .08))
+    }
+
+    .glow {
+      position: absolute;
+      left: 50%;
+      bottom: 8%;
+      width: 120vmax;
+      height: 120vmax;
+      border-radius: 50%;
+      transform: translate(-50%, 50%) scale(calc(.4 + var(--p) * .6));
+      background: radial-gradient(circle, #ffd68cbf, #ffd68c00 60%);
+      opacity: calc(.3 + var(--p) * .7)
+    }
+
+    .hero-text {
+      position: absolute;
+      left: 50%;
+      top: 6vh;
+      width: 92%;
+      max-width: 940px;
+      text-align: center;
+      transform: translate(-50%);
+      z-index: 3
+    }
+
+    .hero-kicker {
+      font-family: var(--deva);
+      font-size: clamp(20px, 3vw, 28px);
+      color: var(--sindoor)
+    }
+
+    .hero-subkicker {
+      font-family: var(--caps);
+      font-size: clamp(11px, 1.5vw, 13px);
+      letter-spacing: .28em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-top: 2px
+    }
+
+    .hero-names {
+      font-family: var(--script);
+      font-weight: 400;
+      font-size: clamp(46px, 8vw, 96px);
+      line-height: 1.05;
+      color: var(--sindoor);
+      text-shadow: 0 2px 18px rgba(255, 244, 222, .9);
+      margin-top: 6px
+    }
+
+    .hero-names span {
+      display: inline-block
+    }
+
+    .hero-names i {
+      display: block;
+      font-family: var(--caps);
+      font-style: normal;
+      font-size: .16em;
+      letter-spacing: .4em;
+      color: var(--gold);
+      margin: .15em 0 .2em
+    }
+
+    .ribbon {
+      display: inline-flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 4px 14px;
+      margin-top: 14px;
+      opacity: 0;
+      font-size: 18px
+    }
+
+    .ribbon span {
+      font-family: var(--caps);
+      font-size: 13px;
+      letter-spacing: .25em;
+      text-transform: uppercase;
+      color: var(--gold);
+      align-self: center
+    }
+
+    .ribbon b {
+      font-weight: 600;
+      color: var(--ink)
+    }
+
+    .temple {
+      position: absolute;
+      left: 50%;
+      bottom: -1%;
+      width: min(94vw, 76vh);
+      z-index: 2;
+      transform: translate(-50%) translateY(calc((1 - var(--p)) * 18%)) scale(calc(.84 + var(--p) * .16));
+      transform-origin: 50% 100%
+    }
+
+    .roses {
+      position: absolute;
+      bottom: -3%;
+      width: min(34vw, 400px);
+      z-index: 4
+    }
+
+    .roses--l {
+      left: 0;
+      transform: translate(calc(var(--p) * -55%))
+    }
+
+    .roses--r {
+      right: 0;
+      transform: translate(calc(var(--p) * 55%))
+    }
+
+    .hero-hint {
+      position: absolute;
+      left: 50%;
+      bottom: 3vh;
+      transform: translate(-50%);
+      z-index: 5;
+      font-family: var(--caps);
+      font-size: 12px;
+      letter-spacing: .25em;
+      text-transform: uppercase;
+      color: var(--ivory);
+      background: #4a2a1c8c;
+      padding: 8px 16px;
+      border-radius: 30px;
+      white-space: nowrap
+    }
+
+    @media (max-width:700px) {
+      .hero-text {
+        top: 10vh
+      }
+
+      .hero-kicker {
+        font-size: 22px
+      }
+
+      .hero-names {
+        font-size: clamp(48px, 14vw, 78px)
+      }
+
+      .ribbon {
+        margin-top: 18px
+      }
+
+      .ribbon b {
+        font-size: 18px
+      }
+
+      .temple {
+        width: max(118vw, min(175vw, 72vh))
+      }
+
+      .roses {
+        width: 46vw
+      }
+    }
+
+    .invite {
+      padding: 120px 16px 80px
+    }
+
+    .court {
+      position: relative;
+      max-width: 1100px;
+      margin: 0 auto;
+      --o: 0
+    }
+
+    .jharokha {
+      position: relative;
+      width: min(100%, 680px);
+      margin: 0 auto;
+      z-index: 2;
+      container-type: inline-size;
+      transform: translateY(calc((1 - var(--o)) * 40px)) scale(calc(.95 + var(--o) * .05))
+    }
+
+    .jharokha-frame {
+      width: 100%;
+      mix-blend-mode: multiply
+    }
+
+    .card {
+      position: absolute;
+      inset: 27% 22%;
+      padding: 2.2cqw 1.6cqw;
+      background: radial-gradient(ellipse 68% 64% at 50% 50%, #fffaeeef 62%, #fffaee00);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: .45cqw;
+      overflow-wrap: anywhere
+    }
+
+    .card-lead {
+      font-style: italic;
+      font-size: max(10px, 2.1cqw);
+      line-height: 1.25;
+      color: var(--sindoor)
+    }
+
+    .card-family {
+      font-family: var(--caps);
+      font-size: max(8.5px, 1.75cqw);
+      line-height: 1.3;
+      letter-spacing: .03em;
+      color: var(--ink)
+    }
+
+    .card-family--sub {
+      font-family: var(--serif);
+      font-style: italic;
+      text-transform: none;
+      letter-spacing: 0;
+      font-size: max(9.5px, 2.05cqw);
+      color: var(--ink-soft)
+    }
+
+    .card-text {
+      font-size: max(9.5px, 2.1cqw);
+      line-height: 1.3;
+      color: var(--ink);
+      margin: .2cqw 0
+    }
+
+    .card-names {
+      font-family: var(--script);
+      font-size: 5.8cqw;
+      line-height: 1.12;
+      color: var(--sindoor)
+    }
+
+    .card-names i {
+      font-style: normal;
+      color: var(--gold);
+      margin: 0 .2em;
+      font-size: .65em
+    }
+
+    .card-date b {
+      display: block;
+      font-family: var(--caps);
+      font-size: max(10px, 2.2cqw);
+      color: var(--ink)
+    }
+
+    .card-date span {
+      font-size: max(9.5px, 2cqw);
+      color: var(--ink-soft)
+    }
+
+    .card-venue {
+      font-size: max(9.5px, 2.05cqw);
+      line-height: 1.28
+    }
+
+    .card-map {
+      margin-top: .6cqw;
+      font-family: var(--caps);
+      font-size: max(8.5px, 1.6cqw);
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--ivory);
+      background: var(--sindoor);
+      padding: 1cqw 2.4cqw;
+      border-radius: 30px;
+      text-decoration: none
+    }
+
+    .chhatri {
+      position: absolute;
+      top: 18%;
+      width: 19%;
+      mix-blend-mode: multiply;
+      opacity: calc(.4 + var(--o) * .6)
+    }
+
+    .chhatri--l {
+      left: 0;
+      transform: translate(calc((1 - var(--o)) * -30%))
+    }
+
+    .chhatri--r {
+      right: 0;
+      transform: translate(calc((1 - var(--o)) * 30%))
+    }
+
+    .peacock {
+      position: absolute;
+      bottom: -4%;
+      width: 27%;
+      z-index: 3;
+      opacity: var(--o)
+    }
+
+    .peacock--l {
+      left: 2%;
+      transform: translate(calc((1 - var(--o)) * -60%))
+    }
+
+    .peacock--r {
+      right: 2%;
+      transform: translate(calc((1 - var(--o)) * 60%))
+    }
+
+    @media (max-width:700px) {
+      .chhatri {
+        display: none
+      }
+
+      .invite {
+        padding: 40px 6px 70px
+      }
+
+      .jharokha {
+        width: 100%
+      }
+
+      .peacock {
+        width: 34%;
+        bottom: -10%
+      }
+
+      .card {
+        inset: 25% 20% 27%;
+        gap: 2px;
+        padding: 0
+      }
+
+      .card-lead {
+        font-size: 9.5px
+      }
+
+      .card-family {
+        font-size: 9.5px;
+        letter-spacing: 0
+      }
+
+      .card-family--sub {
+        font-size: 10px
+      }
+
+      .card-text {
+        font-size: 10px
+      }
+
+      .card-names {
+        font-size: 7.6cqw
+      }
+
+      .card-date b {
+        font-size: 11px
+      }
+
+      .card-date span,
+      .card-venue {
+        font-size: 10.5px
+      }
+
+      .card-map {
+        font-size: 9px;
+        padding: 5px 12px
+      }
+    }
+
+    .journey {
+      padding: 100px 16px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+      max-width: 1150px;
+      margin: 0 auto
+    }
+
+    .toran-wrap {
+      position: relative;
+      aspect-ratio: 1200 / 896;
+      --t: 0
+    }
+
+    .toran-view {
+      position: absolute;
+      inset: 14% 22% 0;
+      overflow: hidden;
+      border-radius: 48% 48% 0 0/30% 30% 0 0
+    }
+
+    .toran-view img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 42%;
+      transform: scale(calc(1.25 - var(--t) * .25))
+    }
+
+    .toran {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      z-index: 2
+    }
+
+    .journey-text {
+      text-align: left
+    }
+
+    .journey-text .motif {
+      margin: 0 0 10px
+    }
+
+    @media (max-width:800px) {
+      .journey {
+        grid-template-columns: 1fr;
+        text-align: center
+      }
+
+      .journey-text,
+      .journey-text .motif {
+        text-align: center;
+        margin-left: auto;
+        margin-right: auto
+      }
+    }
+
+    .events {
+      padding: 100px 16px
+    }
+
+    .arches {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 40px 28px;
+      max-width: 1100px;
+      margin: 0 auto
+    }
+
+    .arch {
+      text-align: center;
+      --a: 0;
+      opacity: calc(.2 + var(--a) * .8);
+      transform: translateY(calc((1 - var(--a)) * 50px))
+    }
+
+    .arch-frame {
+      position: relative;
+      aspect-ratio: 700 / 962
+    }
+
+    .arch-frame .event-art {
+      position: absolute;
+      inset: 20% 17% 4%;
+      border-radius: 50% 50% 0 0/34% 34% 0 0;
+      overflow: hidden;
+      background: var(--cream);
+      z-index: 1;
+      box-shadow: inset 0 0 0 3px var(--gold-soft)
+    }
+
+    .arch-frame .event-art img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: scale(calc(1.15 - var(--a) * .15))
+    }
+
+    .arch-frame>img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none
+    }
+
+    .arch-no {
+      font-family: var(--caps);
+      font-size: 12px;
+      letter-spacing: .3em;
+      color: var(--gold);
+      margin-top: 8px
+    }
+
+    .arch h3 {
+      font-family: var(--script);
+      font-weight: 400;
+      font-size: 40px;
+      line-height: 1.12;
+      color: var(--sindoor)
+    }
+
+    .arch-when {
+      font-weight: 600
+    }
+
+    .arch-venue {
+      color: var(--ink-soft);
+      font-style: italic
+    }
+
+    .arch a {
+      display: inline-block;
+      margin-top: 8px;
+      font-family: var(--caps);
+      font-size: 11px;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--teal);
+      border-bottom: 1px solid currentColor;
+      text-decoration: none
+    }
+
+    .memories {
+      padding: 80px 16px 100px
+    }
+
+    .note {
+      max-width: 680px;
+      margin: 0 auto 60px;
+      text-align: center;
+      background: #fbf4e6d1;
+      border: 1px solid var(--gold-soft);
+      border-radius: 50% 50% 18px 18px/120px 120px 18px 18px;
+      padding: 70px 40px 44px;
+      box-shadow: 0 0 0 8px #fbf4e699, 0 0 0 9px var(--gold-soft)
+    }
+
+    .note p {
+      font-size: 20px
+    }
+
+    .frames {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 28px;
+      padding: 10px 16px 30px;
+      max-width: 1040px;
+      margin: 0 auto
+    }
+
+    .frames figure {
+      background: var(--ivory);
+      padding: 12px 12px 14px;
+      border: 1px solid var(--gold-soft);
+      border-radius: 160px 160px 10px 10px;
+      box-shadow: 0 12px 30px #4a2a1c24
+    }
+
+    .frames img {
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      object-position: 50% 20%;
+      border-radius: 150px 150px 4px 4px
+    }
+
+    @media (max-width:640px) {
+      .frames {
+        display: flex;
+        gap: 18px;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        padding: 10px 16px 30px
+      }
+
+      .frames figure {
+        flex: 0 0 76vw;
+        scroll-snap-align: center
+      }
+    }
+
+    .frames figcaption {
+      text-align: center;
+      font-family: var(--script);
+      font-size: 28px;
+      color: var(--sindoor);
+      margin-top: 6px
+    }
+
+    .know {
+      padding: 80px 16px 40px
+    }
+
+    .know-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
+      max-width: 1050px;
+      margin: 0 auto
+    }
+
+    .tile {
+      background: #fbf4e6e6;
+      border: 1px solid var(--gold-soft);
+      border-radius: 18px;
+      padding: 28px 22px;
+      text-align: center
+    }
+
+    .tile-icon {
+      display: inline-flex;
+      color: var(--sindoor);
+      margin-bottom: 8px
+    }
+
+    .tile h4 {
+      font-family: var(--caps);
+      font-size: 15px;
+      letter-spacing: .1em;
+      color: var(--ink);
+      margin-bottom: 6px
+    }
+
+    .tile p {
+      font-size: 17px;
+      color: var(--ink-soft);
+      line-height: 1.5
+    }
+
+    .rsvp {
+      padding: 60px 16px 110px
+    }
+
+    .rsvp-card {
+      max-width: 620px;
+      margin: 0 auto;
+      background: var(--ivory);
+      border: 1px solid var(--gold-soft);
+      border-radius: 22px;
+      padding: 34px 28px;
+      box-shadow: 0 14px 40px #4a2a1c1f
+    }
+
+    .rsvp-fields {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px
+    }
+
+    .field {
+      flex: 1 1 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      border: 0
+    }
+
+    .field--half {
+      flex: 1 1 200px
+    }
+
+    .field>span {
+      font-family: var(--caps);
+      font-size: 12px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--ink-soft)
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      font: inherit;
+      font-size: 18px;
+      color: var(--ink);
+      background: #fff;
+      border: 1px solid var(--gold-soft);
+      border-radius: 10px;
+      padding: 10px 12px
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      outline: 2px solid var(--gold);
+      outline-offset: 1px
+    }
+
+    .choice {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px
+    }
+
+    .choice label {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 18px
+    }
+
+    .invalid,
+    fieldset.invalid {
+      border-color: var(--sindoor) !important
+    }
+
+    .rsvp-error {
+      color: var(--sindoor);
+      margin-top: 14px
+    }
+
+    .rsvp-send {
+      margin: 24px auto 0;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--caps);
+      font-size: 14px;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--ivory);
+      background: linear-gradient(135deg, var(--sindoor), #7E1720);
+      border: 0;
+      border-radius: 40px;
+      padding: 12px 26px 12px 14px;
+      cursor: pointer;
+      box-shadow: 0 8px 22px #a8232e4d
+    }
+
+    .rsvp-send img {
+      width: 40px
+    }
+
+    .rsvp-send:hover {
+      filter: brightness(1.08)
+    }
+
+    .rsvp-foot {
+      text-align: center;
+      font-size: 15px;
+      color: var(--ink-soft);
+      margin-top: 12px
+    }
+
+    .rsvp-done {
+      text-align: center;
+      font-family: var(--script);
+      font-size: 36px;
+      color: var(--sindoor)
+    }
+
+    .rsvp-done span {
+      display: block;
+      font-family: var(--serif);
+      font-size: 17px;
+      color: var(--ink-soft)
+    }
+
+    .countdown {
+      position: relative;
+      min-height: 100vh;
+      overflow: hidden;
+      display: flex;
+      justify-content: center;
+      padding: 90px 16px 0;
+      --c: 0
+    }
+
+    .pond {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 60%
+    }
+
+    .countdown:before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(#fbf4e6d9, #fbf4e600 50%)
+    }
+
+    .count-panel {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      align-self: flex-start
+    }
+
+    .count {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      margin-top: 18px
+    }
+
+    .count div {
+      min-width: 82px;
+      background: #fbf4e6eb;
+      border: 1px solid var(--gold-soft);
+      border-radius: 14px;
+      padding: 10px 8px
+    }
+
+    .count b {
+      display: block;
+      font-family: var(--caps);
+      font-size: 34px;
+      color: var(--sindoor)
+    }
+
+    .count span {
+      font-size: 13px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--ink-soft)
+    }
+
+    .count b.tick {
+      animation: tick .5s ease
+    }
+
+    @keyframes tick {
+      0% {
+        transform: translateY(-6px);
+        opacity: .3
+      }
+    }
+
+    .count.today {
+      font-family: var(--script);
+      font-size: 46px;
+      color: var(--sindoor)
+    }
+
+    .elephant {
+      position: absolute;
+      bottom: 14%;
+      right: 2%;
+      width: min(32vw, 430px);
+      z-index: 2;
+      transform: translate(calc((1 - var(--c)) * 70%))
+    }
+
+    .lotus-front {
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      width: 100vw;
+      height: 26vh;
+      object-fit: cover;
+      object-position: 50% 0;
+      max-width: none;
+      z-index: 3;
+      transform: translate(-50%) translateY(calc((1 - var(--c)) * 25%))
+    }
+
+    @media (max-width:700px) {
+      .count div {
+        min-width: 66px
+      }
+
+      .count b {
+        font-size: 26px
+      }
+
+      .elephant {
+        width: 70vw;
+        bottom: 9%
+      }
+    }
+
+    .closing {
+      text-align: center;
+      padding: 90px 16px 70px;
+      background: linear-gradient(#fbf4e600, #f4debee6)
+    }
+
+    .closing-temple {
+      width: min(70vw, 420px);
+      margin: 0 auto 20px;
+      -webkit-mask-image: linear-gradient(#000 75%, transparent);
+      mask-image: linear-gradient(#000 75%, transparent)
+    }
+
+    .closing-names {
+      font-family: var(--script);
+      font-size: clamp(46px, 8.5vw, 86px);
+      color: var(--sindoor);
+      line-height: 1.15
+    }
+
+    .closing-names i {
+      font-style: normal;
+      color: var(--gold);
+      margin: 0 .15em;
+      font-size: .7em
+    }
+
+    .closing-line {
+      max-width: 600px;
+      margin: 8px auto 14px;
+      color: var(--ink-soft)
+    }
+
+    .closing small {
+      font-family: var(--caps);
+      font-size: 13px;
+      letter-spacing: .2em;
+      color: var(--gold)
+    }
+
+    .closing-credit {
+      margin-top: 26px;
+      padding-top: 16px;
+      border-top: 1px solid #d9b66c66;
+      max-width: 340px;
+      margin-left: auto;
+      margin-right: auto;
+      font-family: var(--caps);
+      font-size: 11px;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      color: var(--ink-soft)
+    }
+
+    .music-btn {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 60;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 10px 16px 10px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--gold-soft);
+      background: rgba(251, 244, 230, .94);
+      backdrop-filter: blur(8px);
+      color: var(--sindoor);
+      font-family: var(--caps);
+      font-size: 11px;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      cursor: pointer;
+      box-shadow: 0 8px 24px #4a2a1c2e;
+      transition: transform .2s ease, background .2s ease, box-shadow .2s ease
+    }
+
+    .music-btn:hover {
+      transform: translateY(-2px);
+      background: var(--ivory);
+      box-shadow: 0 12px 28px #4a2a1c38
+    }
+
+    .music-btn svg {
+      width: 16px;
+      height: 16px;
+      flex: none
+    }
+
+    .music-bars {
+      display: inline-flex;
+      align-items: flex-end;
+      gap: 2px;
+      height: 12px
+    }
+
+    .music-bars i {
+      display: block;
+      width: 2.5px;
+      height: 4px;
+      border-radius: 2px;
+      background: var(--sindoor);
+      transition: height .2s ease
+    }
+
+    .music-btn.playing .music-bars i:nth-child(1) {
+      animation: eq .9s ease-in-out infinite
+    }
+
+    .music-btn.playing .music-bars i:nth-child(2) {
+      animation: eq .7s ease-in-out .2s infinite
+    }
+
+    .music-btn.playing .music-bars i:nth-child(3) {
+      animation: eq 1.1s ease-in-out .35s infinite
+    }
+
+    @keyframes eq {
+      0%, 100% { height: 4px }
+      50% { height: 12px }
+    }
+
+    @media (prefers-reduced-motion:reduce) {
+      .rv {
+        opacity: 1;
+        transform: none;
+        transition: none
+      }
+    }
+
+    .ord {
+      font-size: .6em;
+      line-height: 0;
+      vertical-align: super;
+      text-transform: lowercase;
+      letter-spacing: .04em;
+      margin-left: .04em
+    }
+
+    @media (max-width:720px) {
+      form :is(div, fieldset, p, span):has(>label>input[type=checkbox], >label>input[type=radio]) {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: .55rem .9rem !important;
+        align-items: start !important;
+      }
+
+      form label:has(>input[type=checkbox]),
+      form label:has(>input[type=radio]) {
+        display: flex !important;
+        align-items: flex-start !important;
+        gap: .5rem !important;
+        margin: 0 !important;
+        min-width: 0 !important;
+        width: auto !important;
+        line-height: 1.3 !important;
+        text-align: left !important;
+        overflow-wrap: anywhere;
+      }
+
+      form label>input[type=checkbox],
+      form label>input[type=radio] {
+        flex: none !important;
+        margin: .12em 0 0 !important;
+      }
+
+      form label>input:is([type=checkbox], [type=radio]):not(:has(~span)) {
+        width: 1.1em !important;
+        height: 1.1em !important;
+        min-width: 0 !important;
+        padding: 0 !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <canvas class="petals" id="petals" aria-hidden="true"></canvas>
+  <img id="petalSprite" src="./images/petal.png" alt="" hidden>
+  <audio id="bgMusic" src="./audio/wedding_song.mp3" loop preload="auto"></audio>
+  <button class="music-btn" id="ws-music" type="button" aria-label="Toggle wedding music" aria-pressed="false">
+    <svg id="musicIcon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+    <span class="music-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+    <span id="musicLabel">Play Music</span>
+  </button>
+
+  <main>
+
+    <section class="hero" id="hero">
+      <div class="stage" id="stage" style="--p: 0.0000;">
+        <img class="sky" src="./images/sky.png" alt="" aria-hidden="true">
+        <span class="glow" aria-hidden="true"></span>
+        <div class="hero-text" id="heroText">
+          <p class="hero-kicker">|| श्री गणेशाय नमः ||</p>
+          <p class="hero-subkicker">Shri Ganeshaya Namaha</p>
+          <h1 class="hero-names"><span>Shivani</span><i>weds</i><span>Vivek</span></h1>
+          <p class="ribbon" id="ribbon"><span>Wedding Date</span><b>Monday, 4<sup class="ord">th</sup> January 2027 ·
+              Nagpur</b></p>
+        </div>
+        <img class="temple" id="temple" src="./images/temple.png" alt="A golden temple with long stone steps">
+        <img class="roses roses--l" id="rosesL" src="./images/roses_left.png" alt="" aria-hidden="true">
+        <img class="roses roses--r" id="rosesR" src="./images/roses_right.png" alt="" aria-hidden="true">
+        <p class="hero-hint" id="heroHint">Scroll — the temple doors are opening</p>
+      </div>
+    </section>
+
+    <section class="invite" id="invite">
+      <div class="court" id="court" style="--o: 0.0000;">
+        <img class="chhatri chhatri--l" src="./images/chhatri_left.png" alt="" aria-hidden="true">
+        <img class="chhatri chhatri--r" src="./images/chhatri_right.png" alt="" aria-hidden="true">
+        <div class="jharokha" id="jharokha">
+          <img class="jharokha-frame" src="./images/jharokha.png" alt="" aria-hidden="true">
+          <div class="card">
+            <p class="card-lead">|| श्री गणेशाय नमः || · Shri Ganeshaya Namaha</p>
+            <p class="card-family">Smt. Rekhatai &amp; Shri. Dr. Bhimrao S. Pawar, Nagpur</p>
+            <p class="card-text">are pleased to solicit your gracious presence on the auspicious occasion of the Wedding
+              of their daughter</p>
+            <p class="card-names"><span>Shivani</span><i>with</i><span>Vivek</span></p>
+            <p class="card-family card-family--sub">(S/o Smt. Sangitatai &amp; Shri. Babarao B. Rathod)</p>
+            <p class="card-date"><b>4<sup class="ord">th</sup> January
+                2027</b><span>Monday</span></p>
+            <p class="card-venue">Hotel Tuli Grand Imperial<br>159, Bokara, Koradi Road, Nagpur</p>
+            <a class="card-map"
+              href="https://maps.google.com/?q=Hotel%20Tuli%20Grand%20Imperial%2C%20159%2C%20Bokara%2C%20Koradi%20Road%2C%20Nagpur"
+              target="_blank" rel="noopener">Find the venue</a>
+          </div>
+        </div>
+        <img class="peacock peacock--l" id="peacockL" src="./images/peacock_left.png" alt="" aria-hidden="true">
+        <img class="peacock peacock--r" id="peacockR" src="./images/peacock_right.png" alt="" aria-hidden="true">
+      </div>
+    </section>
+
+    <section class="journey" id="journey">
+      <div class="toran-wrap" id="toranWrap" style="--t: 0.0000;">
+        <div class="toran-view"><img id="journeyPhoto" src="./photos/gallery-2.jpg" alt="Shivani and Vivek together">
+        </div>
+        <img class="toran" id="toran" src="./images/toran.png" alt="" aria-hidden="true">
+      </div>
+      <div class="journey-text rv">
+        <img class="motif" src="./images/lotus_motif.png" alt="" aria-hidden="true">
+        <p class="kicker">two hearts, one path</p>
+        <h2>Join us as we celebrate their<br>Happily-ever-after</h2>
+        <p class="lede">With the blessings of our elders and loved ones, Smt. Rekhatai &amp; Shri. Dr. Bhimrao S. Pawar
+          and Smt. Sangitatai &amp; Shri. Babarao B. Rathod joyfully invite you to bless Shivani &amp; Vivek as they
+          step into a lifetime of togetherness.</p>
+      </div>
+    </section>
+
+    <section class="events" id="events">
+      <header class="head rv">
+        <img class="motif" src="./images/lotus_motif.png" alt="" aria-hidden="true">
+        <p class="kicker">event schedule · 4 January 2027</p>
+        <h2>Beneath every arch,<br>a celebration</h2>
+      </header>
+      <ol class="arches" id="arches"></ol>
+    </section>
+
+    <section class="memories">
+      <div class="note rv">
+        <img class="motif" src="./images/lotus_motif.png" alt="" aria-hidden="true">
+        <h2>A note from us</h2>
+        <p>Join us as we celebrate their Happily-ever-after. Our hearts are full and our families are overjoyed — come
+          shower your blessings, celebrate every ritual with us, and make these two days unforgettable at Hotel Tuli
+          Grand Imperial, Nagpur.</p>
+      </div>
+      <div class="frames" id="frames" aria-label="Photographs of the couple"></div>
+    </section>
+
+    <div>
+      <section class="know">
+        <header class="head rv">
+          <h2>Things to know</h2>
+        </header>
+        <div class="know-grid" id="knowGrid"></div>
+      </section>
+
+      <section class="rsvp" id="rsvp">
+        <header class="head rv">
+          <h2>Will you bless us with your presence?</h2>
+          <p class="lede">Kindly reply at your earliest convenience, so we can welcome you warmly.</p>
+        </header>
+        <form class="rsvp-card rv" id="rsvpForm" novalidate>
+          <div class="rsvp-fields" id="rsvpFields"></div>
+          <p class="rsvp-error" id="rsvpError" role="alert" hidden></p>
+          <button class="rsvp-send" type="submit"><img src="./images/diya.png" alt="" aria-hidden="true"><span>Send our
+              RSVP</span></button>
+          <p class="rsvp-foot" id="rsvpContactFoot">RSVP / Contact: [phone number to be added]</p>
+        </form>
+      </section>
+    </div>
+
+    <section class="countdown" id="countdownSec" style="--c: 0.0000;">
+      <img class="pond" src="./images/lotus_pond.png" alt="" aria-hidden="true">
+      <div class="count-panel rv">
+        <h2>The countdown begins</h2>
+        <p class="lede">until Shivani &amp; Vivek take their Saptapadi</p>
+        <div class="count" id="countdown" aria-live="polite">
+          <div><b class="tick">00</b><span>days</span></div>
+          <div><b class="tick">00</b><span>hours</span></div>
+          <div><b class="tick">00</b><span>minutes</span></div>
+          <div><b class="tick">00</b><span>seconds</span></div>
+        </div>
+      </div>
+      <img class="elephant" id="elephant" src="./images/elephant.png" alt="A decorated elephant at the water's edge">
+      <img class="lotus-front" id="lotusFront" src="./images/lotus_front.png" alt="" aria-hidden="true">
+    </section>
+
+    <footer class="closing">
+      <img class="closing-temple" src="./images/temple.png" alt="" aria-hidden="true">
+      <p class="kicker">see you in Nagpur</p>
+      <p class="closing-names"><span>Shivani</span><i>&amp;</i><span>Vivek</span></p>
+      <p class="closing-line">With love and warm regards from Smt. Rekhatai &amp; Shri. Dr. Bhimrao S. Pawar &amp; Smt.
+        Sangitatai &amp; Shri. Babarao B. Rathod.</p>
+      <small>4<sup class="ord">th</sup> January 2027 · Hotel Tuli Grand Imperial, 159,
+        Bokara, Koradi Road, Nagpur</small>
+      <p class="closing-credit">Designed by Samdhan Ade</p>
+    </footer>
+
+  </main>
+
+  <script>
+    window.WS = (function () {
+      var venueFull = "Hotel Tuli Grand Imperial, 159, Bokara, Koradi Road, Nagpur";
+      var venueMap = "https://maps.google.com/?q=Hotel%20Tuli%20Grand%20Imperial%2C%20159%2C%20Bokara%2C%20Koradi%20Road%2C%20Nagpur";
+
+      var content = {
+        "couple.name1": "Shivani",
+        "couple.name2": "Vivek",
+        "wedding.date": "2027-01-04T14:00:00+05:30",
+        "wedding.venue": "Hotel Tuli Grand Imperial",
+        "wedding.city": "Nagpur",
+        "events": [
+          {
+            title: "Fuloki Haldi (Carnival)",
+            date: "2027-01-03",
+            time: "11:00",
+            venue: venueFull,
+            image: "./images/events/haldi.png",
+            showRoute: "true",
+            mapLink: venueMap
+          },
+          {
+            title: "Engagement & Sangeet (Pub Night)",
+            date: "2027-01-03",
+            time: "18:30",
+            venue: venueFull,
+            image: "./images/events/sangeet.png",
+            showRoute: "true",
+            mapLink: venueMap
+          },
+          {
+            title: "Barat",
+            date: "2027-01-04",
+            time: "07:30",
+            venue: venueFull,
+            image: "./images/events/baraat.png",
+            showRoute: "true",
+            mapLink: venueMap
+          },
+          {
+            title: "Varmala",
+            date: "2027-01-04",
+            time: "11:30",
+            venue: venueFull,
+            image: "./images/couple_walk.png",
+            showRoute: "true",
+            mapLink: venueMap
+          },
+          {
+            title: "Family Photoshoot",
+            date: "2027-01-04",
+            time: "12:00",
+            venue: venueFull,
+            image: "./images/gallery/03.png",
+            showRoute: "true",
+            mapLink: venueMap
+          },
+          {
+            title: "Saptapadi",
+            date: "2027-01-04",
+            time: "14:00",
+            venue: venueFull,
+            image: "./images/events/pheras.png",
+            showRoute: "true",
+            mapLink: venueMap
+          },
+          {
+            title: "Reception Ceremony",
+            date: "2027-01-04",
+            time: "19:00",
+            venue: venueFull,
+            image: "./images/events/reception.png",
+            showRoute: "true",
+            mapLink: venueMap
+          }
+        ],
+        "events.onwards": "",
+        "events.routeLabel": "See the route",
+        "gallery": [
+          { src: "./photos/couple.webp", alt: "Together" },
+          { src: "./photos/gallery-2.jpg", alt: "Forever begins" },
+          { src: "./photos/gallery-3.jpg", alt: "Hand in hand" },
+          { src: "./photos/gallery-10.jpg", alt: "Our engagement" },
+          { src: "./photos/bride.jpg", alt: "Shivani" },
+          { src: "./images/gallery/groom-1.jpg", alt: "Vivek" },
+          { src: "./photos/gallery-11.webp", alt: "Grace & smiles" },
+          { src: "./images/gallery/groom-2.jpg", alt: "Blessings & joy" },
+          { src: "./photos/gallery-12.webp", alt: "Golden moments" }
+        ],
+        "know": [
+          {
+            icon: "dress",
+            title: "Celebration Themes",
+            body: "Carnival vibrancy for Fuloki Haldi, Pub Night glam for Engagement & Sangeet, and traditional festive attire for Day 2."
+          },
+          {
+            icon: "sun",
+            title: "Nagpur Weather",
+            body: "Pleasant January days and cool winter evenings. Carry a light shawl or jacket for the evening festivities."
+          },
+          {
+            icon: "pin",
+            title: "Venue",
+            body: "Hotel Tuli Grand Imperial, 159, Bokara, Koradi Road, Nagpur."
+          },
+          {
+            icon: "info",
+            title: "RSVP & Contact",
+            body: "[phone number to be added]"
+          }
+        ],
+        "rsvp.thanks": "Thank you — we look forward to celebrating with you!",
+        "rsvp.declined": "Thank you for letting us know — your blessings mean the world.",
+        "rsvp.whatsapp": ""
+      };
+
+      function fmt(val, mode) {
+        var str = val == null ? "" : String(val);
+        if (!mode) return str;
+        var ord = function (n) {
+          var s = ["th", "st", "nd", "rd"], v = n % 100;
+          return n + (s[(v - 20) % 10] || s[v] || "th");
+        };
+        var to12h = function (t) {
+          var m = /^(\d{1,2}):(\d{2})/.exec(t);
+          if (!m) return t;
+          var h = Number(m[1]);
+          return (h % 12 || 12) + ":" + m[2] + " " + (h < 12 ? "AM" : "PM");
+        };
+        var dateOnly = /^\d{4}-\d{2}-\d{2}$/.test(str);
+        var d = str ? new Date(dateOnly ? str + "T00:00:00Z" : str) : null;
+        var ok = !!d && !Number.isNaN(d.getTime());
+        var tz = dateOnly ? "UTC" : "Asia/Kolkata";
+        var part = function (opts) {
+          return ok ? new Intl.DateTimeFormat("en-GB", Object.assign({ timeZone: tz }, opts)).format(d) : "";
+        };
+        switch (mode) {
+          case "digits": return str.replace(/\D/g, "");
+          case "weekday": return part({ weekday: "long" });
+          case "day": return part({ day: "numeric" });
+          case "daySuffix": return ok ? ord(Number(part({ day: "numeric" }))).replace(/^\d+/, "") : "";
+          case "month": return part({ month: "long" });
+          case "time": return /^\d{1,2}:\d{2}$/.test(str) ? to12h(str) : "";
+          default: return str;
+        }
+      }
+
+      var icons = {
+        sun: '<path d="M12 3v2m0 14v2m9-9h-2M5 12H3m14.1-6.1l-1.4 1.4M7.3 16.7l-1.4 1.4m12.2 0l-1.4-1.4M7.3 7.3L5.9 5.9"/><circle cx="12" cy="12" r="4"/>',
+        dress: '<path d="M9 3h6l-1 5 5 13H5l5-13z M9 3l3 3 3-3"/>',
+        pin: '<path d="M12 21s-7-6.5-7-12a7 7 0 0114 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/>',
+        info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/>'
+      };
+
+      var htmlMap = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
+
+      return {
+        content: content,
+        rsvp: [
+          { id: "f_name", label: "Your name", type: "text", required: true, placeholder: "Full Name", options: null },
+          { id: "f_attending", label: "Will you be joining us?", type: "radio", required: true, placeholder: null, options: ["Yes, joyfully", "Sorry, cannot make it"] },
+          { id: "f_events", label: "Which events will you attend?", type: "checkbox", required: false, placeholder: null, options: [] },
+          { id: "f_guests", label: "How many guests?", type: "number", required: false, placeholder: "1", options: null },
+          { id: "f_note", label: "Blessings & note for the couple", type: "textarea", required: false, placeholder: null, options: null }
+        ],
+        get: function (k) { return content[k]; },
+        fmt: fmt,
+        esc: function (s) {
+          return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return htmlMap[c]; }).replace(/\r?\n/g, "<br>");
+        },
+        icon: function (id, size) {
+          var d = icons[id];
+          if (!d) return "";
+          size = size || 24;
+          return '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + d + "</svg>";
+        },
+        send: function (lines) {
+          var wa = fmt(content["rsvp.whatsapp"], "digits");
+          if (wa && wa.length >= 10) {
+            var msg = encodeURIComponent(lines.join("\n"));
+            window.open("https://wa.me/" + wa + "?text=" + msg, "_blank", "noopener");
+            return Promise.resolve(true);
+          }
+          var toast = document.createElement("div");
+          toast.setAttribute("role", "status");
+          toast.textContent = "RSVP recorded locally — add a contact phone number to enable WhatsApp RSVP.";
+          toast.style.cssText = "position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:2147483647;max-width:calc(100% - 32px);padding:12px 18px;border-radius:12px;background:#1f1f23;color:#fff;font:500 14px/1.4 system-ui,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.25);text-align:center";
+          document.body.appendChild(toast);
+          setTimeout(function () { toast.remove(); }, 5000);
+          return Promise.resolve(false);
+        }
+      };
+    })();
+
+    (function () {
+      var CONFIG = {
+        weddingDate: WS.get("wedding.date"),
+        names: WS.get("couple.name1") + " & " + WS.get("couple.name2"),
+        events: WS.get("events") || [],
+        gallery: (WS.get("gallery") || []).slice(0, 12),
+        know: WS.get("know") || [],
+        rsvp: WS.rsvp || []
+      };
+
+      var reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
+      var clamp = function (v, lo, hi) {
+        if (lo === void 0) lo = 0;
+        if (hi === void 0) hi = 1;
+        return Math.min(Math.max(v, lo), hi);
+      };
+      var ease = function (t) { return 1 - Math.pow(1 - t, 3); };
+      var smooth = function (t) { return t * t * (3 - 2 * t); };
+      var $ = function (id) { return document.getElementById(id); };
+      var on = function (v) { return v !== "false" && v !== void 0 && v !== ""; };
+
+      function wsMapHref(link, venue) {
+        var s = (link || "").trim();
+        if (/^https?:\/\//i.test(s)) return s;
+        return "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(venue || "");
+      }
+
+      function through(el) {
+        var r = el.getBoundingClientRect();
+        return clamp((innerHeight - r.top) / (innerHeight + r.height));
+      }
+
+      function pinned(el) {
+        var r = el.getBoundingClientRect();
+        return clamp(-r.top / Math.max(1, r.height - innerHeight));
+      }
+
+      function follow(targetFn, applyFn, rate) {
+        if (rate === void 0) rate = 0.1;
+        if (reduceMotion) { applyFn(1); return; }
+        var cur = targetFn();
+        (function tick() {
+          cur += (targetFn() - cur) * rate;
+          applyFn(cur);
+          requestAnimationFrame(tick);
+        })();
+      }
+
+      var Petals = (function () {
+        var canvas = $("petals"), sprite = $("petalSprite");
+        if (!canvas || reduceMotion) return { burst: function () { } };
+        var ctx = canvas.getContext("2d");
+        var w, h, dpr, items = [];
+        function resize() {
+          dpr = Math.min(devicePixelRatio || 1, 2);
+          w = canvas.width = innerWidth * dpr;
+          h = canvas.height = innerHeight * dpr;
+        }
+        resize();
+        addEventListener("resize", resize);
+
+        function spawn(x, y, vx, vy) {
+          if (items.length > 40) return;
+          items.push({
+            x: x, y: y, vx: vx, vy: vy,
+            s: (14 + Math.random() * 14) * dpr,
+            a: Math.random() * 6.3,
+            spin: (Math.random() - 0.5) * 0.08,
+            sway: Math.random() * 6.3,
+            life: 1
+          });
+        }
+
+        function burst(cx, cy, count) {
+          for (var i = 0; i < count; i++) {
+            var ang = -Math.PI / 2 + (Math.random() - 0.5) * 2.4;
+            var spd = (3 + Math.random() * 6) * dpr;
+            spawn(cx * dpr, cy * dpr, Math.cos(ang) * spd, Math.sin(ang) * spd);
+          }
+        }
+
+        var lastScroll = scrollY;
+        (function frame() {
+          var dy = Math.abs(scrollY - lastScroll);
+          lastScroll = scrollY;
+          var n = Math.min(dy * 0.002, 0.2) + (Math.random() < 0.008 ? 1 : 0);
+          for (var i = 0; i < n; i++) {
+            spawn(Math.random() * w, -20 * dpr, (Math.random() - 0.5) * dpr, (0.6 + Math.random()) * dpr);
+          }
+          ctx.clearRect(0, 0, w, h);
+          var ready = sprite && sprite.complete && sprite.naturalWidth;
+          for (var j = items.length - 1; j >= 0; j--) {
+            var p = items[j];
+            p.vy = Math.min(p.vy + 0.05 * dpr, 1.9 * dpr);
+            p.vx *= 0.985;
+            p.sway += 0.03;
+            p.x += p.vx + Math.sin(p.sway) * 0.8 * dpr;
+            p.y += p.vy;
+            p.a += p.spin;
+            if (p.y > h * 0.9) p.life -= 0.025;
+            if (p.life <= 0 || p.y > h + 30) { items.splice(j, 1); continue; }
+            ctx.save();
+            ctx.globalAlpha = p.life * 0.9;
+            ctx.translate(p.x, p.y);
+            ctx.rotate(p.a);
+            ctx.scale(1, Math.abs(Math.cos(p.sway)) * 0.5 + 0.5);
+            if (ready) {
+              ctx.drawImage(sprite, -p.s / 2, -p.s / 2, p.s, p.s);
+            } else {
+              ctx.fillStyle = "#D9677E";
+              ctx.beginPath();
+              ctx.ellipse(0, 0, p.s / 3, p.s / 5, 0, 0, 6.3);
+              ctx.fill();
+            }
+            ctx.restore();
+          }
+          requestAnimationFrame(frame);
+        })();
+
+        return { burst: burst };
+      })();
+
+      var hero = $("hero");
+      if (hero) {
+        var stage = $("stage"), heroHint = $("heroHint"), ribbon = $("ribbon"), heroText = $("heroText");
+        var bursted = false;
+        follow(function () { return pinned(hero); }, function (p) {
+          stage.style.setProperty("--p", ease(p).toFixed(4));
+          heroHint.style.opacity = (1 - clamp(p / 0.15)).toFixed(3);
+          if (ribbon) {
+            var rp = ease(clamp((p - 0.45) / 0.3));
+            ribbon.style.opacity = rp.toFixed(3);
+            ribbon.style.transform = "translateY(" + ((1 - rp) * 20).toFixed(1) + "px)";
+          }
+          heroText.style.transform = "translateX(-50%) translateY(" + (-p * 4).toFixed(2) + "vh)";
+          if (!bursted && p > 0.6) { bursted = true; Petals.burst(innerWidth / 2, innerHeight * 0.35, 18); }
+          if (p < 0.3) bursted = false;
+        });
+      }
+
+      var court = $("court");
+      if (court) {
+        follow(function () {
+          var top = court.getBoundingClientRect().top;
+          return smooth(clamp((innerHeight * 0.95 - top) / (innerHeight * 0.7)));
+        }, function (v) { court.style.setProperty("--o", v.toFixed(4)); });
+      }
+
+      var toranWrap = $("toranWrap");
+      if (toranWrap) {
+        follow(function () { return smooth(clamp(through(toranWrap) * 1.8 - 0.2)); },
+          function (v) { toranWrap.style.setProperty("--t", v.toFixed(4)); });
+      }
+
+      function dayOrd(d) {
+        if (!WS.fmt(d, "day")) return "";
+        return WS.esc(WS.fmt(d, "day")) + '<sup class="ord">' + WS.esc(WS.fmt(d, "daySuffix")) + "</sup>";
+      }
+
+      function when(d) {
+        return [WS.esc(WS.fmt(d, "weekday")), [dayOrd(d), WS.esc(WS.fmt(d, "month"))].filter(Boolean).join(" ")].filter(Boolean).join(", ");
+      }
+
+      var arches = $("arches");
+      if (arches) {
+        arches.innerHTML = CONFIG.events.map(function (ev, idx) {
+          var onwards = WS.get("events.onwards");
+          return '<li class="arch">' +
+            '<div class="arch-frame">' +
+            '<img src="./images/event_arch.png" alt="" aria-hidden="true">' +
+            (ev.image ? '<div class="event-art"><img src="' + WS.esc(ev.image) + '" alt="' + WS.esc(ev.title) + '" loading="lazy" onerror="this.parentNode.style.display=\'none\'"></div>' : "") +
+            "</div>" +
+            '<p class="arch-no">' + String(idx + 1).padStart(2, "0") + "</p>" +
+            "<h3>" + WS.esc(ev.title) + "</h3>" +
+            '<p class="arch-when"><span>' + when(ev.date) + "</span>" +
+            (ev.time ? " · " + WS.esc(WS.fmt(ev.time, "time")) + (onwards ? " <span>" + WS.esc(onwards) + "</span>" : "") : "") +
+            "</p>" +
+            (ev.venue ? '<p class="arch-venue">' + WS.esc(ev.venue) + "</p>" : "") +
+            (on(ev.showRoute) && (ev.venue || ev.mapLink)
+              ? '<a href="' + WS.esc(wsMapHref(ev.mapLink, ev.venue)) + '" target="_blank" rel="noopener">' + WS.esc(WS.get("events.routeLabel")) + "</a>"
+              : "") +
+            "</li>";
+        }).join("");
+
+        Array.prototype.forEach.call(arches.children, function (li) {
+          follow(function () { return smooth(clamp((through(li) - 0.05) / 0.3)); },
+            function (v) { li.style.setProperty("--a", v.toFixed(4)); }, 0.09);
+        });
+      }
+
+      var frames = $("frames");
+      if (frames) {
+        if (!CONFIG.gallery.length) {
+          frames.remove();
+        } else {
+          frames.innerHTML = CONFIG.gallery.map(function (item, idx) {
+            return '<figure class="rv" style="transition-delay:' + ((idx % 4) * 90) + 'ms">' +
+              '<img src="' + WS.esc(item.src) + '" alt="' + WS.esc(item.alt || "") + '" loading="lazy">' +
+              (item.alt ? "<figcaption>" + WS.esc(item.alt) + "</figcaption>" : "") +
+              "</figure>";
+          }).join("");
+        }
+      }
+
+      var knowGrid = $("knowGrid");
+      if (knowGrid) {
+        knowGrid.innerHTML = CONFIG.know.map(function (item, idx) {
+          return '<div class="tile rv" style="transition-delay:' + (idx * 90) + 'ms">' +
+            '<span class="tile-icon">' + WS.icon(item.icon, 32) + "</span>" +
+            "<h4>" + WS.esc(item.title) + "</h4><p>" + WS.esc(item.body) + "</p>" +
+            "</div>";
+        }).join("");
+      }
+
+      var countdownSec = $("countdownSec");
+      if (countdownSec) {
+        follow(function () { return ease(clamp((through(countdownSec) - 0.1) / 0.4)); },
+          function (v) { countdownSec.style.setProperty("--c", v.toFixed(4)); }, 0.07);
+      }
+
+      var countdownEl = $("countdown");
+      if (countdownEl) {
+        var targetMs = new Date(CONFIG.weddingDate).getTime();
+        if (Number.isNaN(targetMs)) {
+          countdownEl.hidden = true;
+        } else {
+          var nums = Array.prototype.slice.call(countdownEl.querySelectorAll("b"));
+          var pad2 = function (n) { return String(n).padStart(2, "0"); };
+          (function updateCountdown() {
+            var diff = targetMs - Date.now();
+            if (diff <= 0) {
+              countdownEl.className = "count today";
+              countdownEl.textContent = "Today is the day";
+              return;
+            }
+            var vals = [
+              Math.floor(diff / 86400000),
+              Math.floor((diff % 86400000) / 3600000),
+              Math.floor((diff % 3600000) / 60000),
+              Math.floor((diff % 60000) / 1000)
+            ];
+            vals.forEach(function (val, idx) {
+              var b = nums[idx];
+              if (b && b.textContent !== pad2(val)) {
+                b.textContent = pad2(val);
+                b.classList.remove("tick");
+                void b.offsetWidth;
+                b.classList.add("tick");
+              }
+            });
+            setTimeout(updateCountdown, 1000);
+          })();
+        }
+      }
+
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) entry.target.classList.add("in");
+          else if (entry.intersectionRatio === 0) entry.target.classList.remove("in");
+        });
+      }, { threshold: [0, 0.2] });
+      document.querySelectorAll(".rv").forEach(function (el) { io.observe(el); });
+
+      var rsvpForm = $("rsvpForm");
+      if (rsvpForm) {
+        var eventTitles = CONFIG.events.map(function (e) { return e.title; }).filter(Boolean);
+        function getOptions(q) {
+          return q.id === "f_events" && eventTitles.length ? eventTitles : (q.options || []);
+        }
+
+        $("rsvpFields").innerHTML = CONFIG.rsvp.map(function (q, idx) {
+          var name = "q" + idx;
+          var label = WS.esc(q.label);
+          var ph = q.placeholder ? ' placeholder="' + WS.esc(q.placeholder) + '"' : "";
+          var req = q.required ? " required" : "";
+          if (q.type === "textarea") {
+            return '<label class="field"><span>' + label + '</span><textarea name="' + name + '" rows="3"' + ph + req + "></textarea></label>";
+          }
+          if (q.type === "radio" || q.type === "checkbox") {
+            var isEv = q.id === "f_events";
+            return '<fieldset class="field" data-q="' + idx + '"><span>' + label + '</span><div class="choice">' +
+              getOptions(q).map(function (opt) {
+                return '<label><input type="' + q.type + '" name="' + name + '" value="' + WS.esc(opt) + '"' + (isEv ? " checked" : "") + "> " + WS.esc(opt) + "</label>";
+              }).join("") +
+              "</div></fieldset>";
+          }
+          var type = ["email", "tel", "number", "date"].indexOf(q.type) >= 0 ? q.type : "text";
+          return '<label class="field' + (type === "number" || type === "date" ? " field--half" : "") + '"><span>' + label + '</span><input type="' + type + '" name="' + name + '"' + (type === "number" ? ' min="1"' : "") + ph + req + "></label>";
+        }).join("");
+
+        var rsvpError = $("rsvpError");
+        function setErr(msg) {
+          rsvpError.textContent = msg;
+          rsvpError.hidden = !msg;
+        }
+        function readVal(fd, q, idx) {
+          if (q.type === "checkbox") return fd.getAll("q" + idx).join(", ");
+          return (fd.get("q" + idx) || "").toString().trim();
+        }
+
+        rsvpForm.addEventListener("submit", function (e) {
+          e.preventDefault();
+          var fd = new FormData(rsvpForm), missing = [];
+          CONFIG.rsvp.forEach(function (q, idx) {
+            var bad = q.required && !readVal(fd, q, idx);
+            rsvpForm.querySelectorAll('[name="q' + idx + '"]').forEach(function (el) { el.classList.toggle("invalid", bad); });
+            var fs = rsvpForm.querySelector('[data-q="' + idx + '"]');
+            if (fs) fs.classList.toggle("invalid", bad);
+            if (bad) missing.push(q.label);
+          });
+          if (missing.length) {
+            setErr("Please answer: " + missing.join(", ") + ".");
+            return;
+          }
+          setErr("");
+          var lines = ["RSVP — " + CONFIG.names];
+          CONFIG.rsvp.forEach(function (q, idx) {
+            var v = readVal(fd, q, idx);
+            if (v) lines.push(q.label + ": " + v);
+          });
+          WS.send(lines);
+
+          var attIdx = CONFIG.rsvp.findIndex(function (q) { return q.id === "f_attending"; });
+          var declined = attIdx >= 0 && CONFIG.rsvp[attIdx].options &&
+            readVal(fd, CONFIG.rsvp[attIdx], attIdx) === CONFIG.rsvp[attIdx].options.slice(-1)[0];
+          rsvpForm.innerHTML = '<p class="rsvp-done"><i>' + WS.esc(declined ? WS.get("rsvp.declined") : WS.get("rsvp.thanks")) + "</i><span>Your response has been noted for Shivani &amp; Vivek.</span></p>";
+          var rect = rsvpForm.getBoundingClientRect();
+          Petals.burst(rect.left + rect.width / 2, rect.top + 40, 20);
+        });
+      }
+
+      var bgMusic = $("bgMusic"), musicBtn = $("ws-music"), musicIcon = $("musicIcon"), musicLabel = $("musicLabel");
+      if (bgMusic && musicBtn) {
+        var userToggled = false;
+        function syncMusicUI() {
+          var playing = !bgMusic.paused;
+          musicBtn.classList.toggle("playing", playing);
+          musicBtn.setAttribute("aria-pressed", String(playing));
+          musicLabel.textContent = playing ? "Music On" : "Play Music";
+          musicIcon.innerHTML = playing
+            ? '<path d="M6 5h4v14H6zm8 0h4v14h-4z"/>'
+            : '<path d="M8 5v14l11-7z"/>';
+        }
+        function tryPlay() {
+          var p = bgMusic.play();
+          if (p && typeof p.then === "function") {
+            p.then(syncMusicUI).catch(syncMusicUI);
+          } else {
+            syncMusicUI();
+          }
+        }
+        bgMusic.addEventListener("play", syncMusicUI);
+        bgMusic.addEventListener("pause", syncMusicUI);
+        musicBtn.addEventListener("click", function (e) {
+          e.stopPropagation();
+          userToggled = true;
+          if (bgMusic.paused) tryPlay();
+          else bgMusic.pause();
+        });
+        var unlock = function () {
+          if (!userToggled && bgMusic.paused) tryPlay();
+          document.removeEventListener("pointerdown", unlock);
+          document.removeEventListener("keydown", unlock);
+        };
+        document.addEventListener("pointerdown", unlock, { passive: true });
+        document.addEventListener("keydown", unlock, { passive: true });
+        tryPlay();
+      }
+    })();
+  </script>
+</body>
+
+</html>
